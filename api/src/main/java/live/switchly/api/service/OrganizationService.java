@@ -21,6 +21,10 @@ public class OrganizationService {
         Organization organization = new Organization(UUID.randomUUID(), name);
         return organizationRepository.save(organization);
     }
+    public Organization create(String name) {
+        Organization organization = new Organization(UUID.randomUUID(), name);
+        return organizationRepository.save(organization);
+    }
 
     public Organization findById(UUID id) {
         return organizationRepository.findById(id)
